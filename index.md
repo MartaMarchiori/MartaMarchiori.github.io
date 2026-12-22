@@ -9,7 +9,6 @@ nav: about
     <span class="label">Ph.D. in Artificial Intelligence for Society</span>
     <h1>Marta Marchiori Manerba</h1>
     <ul class="hero-roles">
-      <li class="hero-mark" aria-hidden="true">*</li>
       <li>Socially Aware NLP</li>
       <li>Sociotechnical Safety</li>
       <li>Participatory Design</li>
