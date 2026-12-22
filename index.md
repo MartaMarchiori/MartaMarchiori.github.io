@@ -6,8 +6,7 @@ nav: about
 <div class="hero-band">
 <section class="hero container">
   <div class="hero-text">
-    <span class="label">Ph.D. in Artificial Intelligence for Society</span>
-    <h1>Marta Marchiori Manerba</h1>
+    <h1>About</h1>
     <ul class="hero-roles">
       <li>Socially Aware NLP</li>
       <li>Sociotechnical Safety</li>
